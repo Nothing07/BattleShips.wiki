@@ -8,6 +8,17 @@
 
 ## 1. Gameplay Overview
 
+Overview:
+A strategic battle occurs on the seven seas, two admirals each man a battleship and endeavour to destroy one another’s strategically placed fleets. Each turn both admirals are allowed to take one shot, and must declare if their shot was a successful hit or an unfortunate miss. Until all vessels of one particular fleet are all destroyed. And the loosing admiral announces “You Sunk my Battleship”.
+Platform: 
+PC (Personal Computer)
+
+Visual Style:
+Abstract in which the game is made up of geometric shapes and vivid colours.
+
+Audio Style:
+Utilises a retro style audio board that features warfare sounds.
+
 ## 2. Game Screens and Flow
 
 ## 3. User Interface
