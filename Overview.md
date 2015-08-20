@@ -30,13 +30,14 @@ Each player places the 5 ships somewhere on their board.  The ships can only be 
 Once the guessing begins, the players may not move the ships.
 
 **Ship Values**:
-| Type of Ship  | Size           |
-| ------------- |:-------------:|
+
+|   Type of Ship    | Size           |
+| ------------- |-------------|
 | Air Crafter   | 5 |
 | Battleship    | 4|
 | Submarine | 3|
 | Destroyer | 3 |
-|Patrol Boat | 2 |
+| Patrol Boat | 2 |
 
 **Playing the Game**
 Player's take turns guessing by firing a missile based upon a set of coordinates that they click on their enemies board eg.F6. If the opponent does not have any ship located at F6, the screen indicates a miss with a splash mark. This miss is recorded on the enemy’s board by a stationary splash mark and a error noise occurs. If the shot hits, there is a fire mark over that square and an explosion noise which indicates that a hit has occurred.
