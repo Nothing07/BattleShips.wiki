@@ -1,5 +1,5 @@
 # BattleShips
-3
+
 ## Team Members:
 * Matt Scott  
 * Rodrigo Sanchez  
