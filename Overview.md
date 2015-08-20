@@ -35,7 +35,7 @@ Once the guessing begins, the players may not move the ships.
 
 |   Type of Ship    | Size           |
 | ------------- |-------------|
-| Air Crafter   | 5 |
+| Aircraft Carrier  | 5 |
 | Battleship    | 4|
 | Submarine | 3|
 | Destroyer | 3 |
