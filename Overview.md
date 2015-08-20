@@ -10,6 +10,7 @@
 
 Overview:
 A strategic battle occurs on the seven seas, two admirals each man a battleship and endeavour to destroy one another’s strategically placed fleets. Each turn both admirals are allowed to take one shot, and must declare if their shot was a successful hit or an unfortunate miss. Until all vessels of one particular fleet are all destroyed. And the loosing admiral announces “You Sunk my Battleship”.
+
 Platform: 
 PC (Personal Computer)
 
